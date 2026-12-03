@@ -371,7 +371,7 @@ if check_password():
                 
                 with st.spinner("トレーニング履歴とジム設備・前提条件を分析中..."):
                     ai_res = ai_client.models.generate_content(
-                        model='gemini-2.5-flash',
+                        model='gemini-3.8-flash',
                         contents=prompt,
                         config=genai.types.GenerateContentConfig(system_instruction="あなたは科学的根拠を重視し、ユーザーの状況に柔軟に寄り添うパーソナルトレーナーです。提供された『利用可能なジムの器具・設備』のリストにあるマシンや設備をベースに、『必ず守るべき必須の前提条件』を満たした具体的で実践しやすいメニューを作成してください。")
                     )
@@ -401,7 +401,7 @@ if check_password():
                 
                 with st.spinner("食事履歴とプロフィールから最適な栄養バランスを計算中..."):
                     ai_res = ai_client.models.generate_content(
-                        model='gemini-2.5-flash',
+                        model='gemini-3.8-flash',
                         contents=prompt,
                         config=genai.types.GenerateContentConfig(system_instruction="あなたは栄養学の知識が豊富で、ユーザーの日々の生活に寄り添う優秀なスポーツ栄養士・管理栄養士です。堅苦しくなく、明日からすぐに真似できる具体的で美味しい食事アドバイスを提供してください。")
                     )
