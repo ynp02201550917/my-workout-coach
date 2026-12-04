@@ -5,7 +5,7 @@ import datetime
 import time
 from collections import defaultdict
 
-GEMINI_MODEL = "gemini-3.7-flash"
+GEMINI_MODEL = "gemini-3.6-flash"
 
 
 # --- セキュリティ対策③：パスワード簡易認証 ---
